@@ -11,6 +11,10 @@ Técnico em Informática (Suporte N2 e Infraestrutura) na Hard System Santos · 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Responsivo](https://img.shields.io/badge/responsivo-celular%20e%20computador-5fb3ff?style=for-the-badge)
 
+[![Site no ar](https://img.shields.io/badge/site-no%20ar-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://meu-site-teal-psi.vercel.app/)
+
+### [🌐 Ver o portfólio no ar](https://meu-site-teal-psi.vercel.app/)
+
 [💼 LinkedIn](https://www.linkedin.com/in/leonardortbarros/) ·
 [🐙 GitHub](https://github.com/Myashiror) ·
 [📄 Currículo (PDF)](Curriculo-Leonardo-Barros.pdf)
@@ -107,11 +111,9 @@ Sem dependências para instalar e sem etapa de build.
 
 ## ▶️ Como rodar e publicar
 
-**No computador:** basta abrir o `index.html` no navegador.
+**No ar:** [meu-site-teal-psi.vercel.app](https://meu-site-teal-psi.vercel.app/), publicado na **Vercel**. Cada envio para a branch `main` atualiza o site automaticamente.
 
-**Publicar:** qualquer hospedagem de site estático serve.
-- **Vercel:** *Add New → Project*, escolha este repositório e clique em *Deploy*.
-- **GitHub Pages:** *Settings → Pages → Branch: main / root*.
+**No computador:** basta abrir o `index.html` no navegador.
 
 ## ✏️ Como editar o conteúdo
 
@@ -125,6 +127,7 @@ Sem dependências para instalar e sem etapa de build.
 
 ## 📞 Contato
 
+- **Portfólio:** [meu-site-teal-psi.vercel.app](https://meu-site-teal-psi.vercel.app/)
 - **LinkedIn:** [linkedin.com/in/leonardortbarros](https://www.linkedin.com/in/leonardortbarros/)
 - **GitHub:** [@Myashiror](https://github.com/Myashiror)
 - **E-mail:** Leonardo-Myashiror@hotmail.com
