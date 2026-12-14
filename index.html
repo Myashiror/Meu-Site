@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leonardo Barros · Portfólio e apresentação</title>
+<meta name="description" content="Portfólio de Leonardo Barros: técnico em informática (suporte N2 e infraestrutura) formado em Análise e Desenvolvimento de Sistemas pela FIAP. Sites e aplicações web publicados, como o site da HSS Tecnologia Integrada e o MoneyBox.">
+<meta property="og:title" content="Leonardo Barros · Portfólio">
+<meta property="og:description" content="Suporte de TI e desenvolvimento web. Projetos no ar: HSS Tecnologia Integrada, MoneyBox e mais.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07142b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307142b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23d7dde6' text-anchor='middle'%3ELB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Hanken+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+/* VOICE  pessoal e profissional: um técnico que constrói coisas
+   IDEA   a placa de circuito vista de perto, com um patch panel como assinatura (cada porta acesa é um projeto)
+   COLOUR azul-marinho #07142b dominante, prata da logo #d7dde6 nos títulos, azul-céu #5fb3ff de destaque
+   TYPE   Cinzel (a letra da logo) nos títulos + Hanken Grotesk no texto
+   CORES: para mudar o tom, altere só as variáveis abaixo */
+:root{color-scheme:dark;
+--bg:#07142b;                       /* azul-marinho: fundo principal */
+--ink:#eaf1fb;                      /* texto principal */
+--silver:#d7dde6;                   /* prata da logo: títulos */
+--soft:#a9bcda;                     /* textos secundários */
+--glass:rgba(12,32,66,.55);         /* fundo dos painéis de vidro */
+--line:rgba(140,185,240,.22);       /* bordas */
+--accent:#5fb3ff;                   /* azul-céu: destaque */
+--on-accent:#06152b;                /* texto sobre o destaque */
+--blur:blur(14px) saturate(1.25)}   /* intensidade do desfoque */
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+/* Fundo fixo da página. Se existir o arquivo fundo-azul.jpg na pasta, ele aparece por trás; senão fica só o gradiente com trilhas de circuito */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(900px 500px at 85% -10%,rgba(95,179,255,.16),transparent 60%),
+  radial-gradient(700px 500px at -10% 40%,rgba(36,73,127,.35),transparent 60%),
+  linear-gradient(180deg,rgba(7,20,43,.55),rgba(7,20,43,.9) 60%,rgba(7,20,43,.96)),
+  url("fundo-azul.jpg") center/cover no-repeat,var(--bg)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;background-image:
+  linear-gradient(var(--accent) 1px,transparent 1px),linear-gradient(90deg,var(--accent) 1px,transparent 1px);
+  background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 70% 0%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 0%,#000 10%,transparent 70%)}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
+h1,h2{font-family:Cinzel,Georgia,serif;font-weight:700;color:var(--silver);letter-spacing:.01em}
+h2{font-size:clamp(32px,4vw,46px)}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.lead{font-size:17px;color:var(--soft);max-width:60ch}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+
+/* Vidro com desfoque, usado em menus, cartões e painéis */
+.glass{background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border:1px solid var(--line)}
+/* Animação de elevar ao passar o mouse */
+.lift{transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s,border-color .28s}
+.lift:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 24px rgba(95,179,255,.22)}
+
+/* navegação */
+nav{position:sticky;top:0;z-index:10;background:rgba(7,20,43,.7);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.brand{text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:12px;font-family:Cinzel,Georgia,serif;font-weight:700;letter-spacing:.08em;color:var(--silver)}
+/* Monograma LB. Se existir logo-lb.jpg na pasta, a imagem cobre as letras */
+.mono{position:relative;flex:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:linear-gradient(145deg,#12284d,#0a1a35);display:grid;place-items:center;overflow:hidden;font:700 17px/1 Cinzel,Georgia,serif;color:var(--silver);letter-spacing:.02em}
+.mono img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:51% 32%;transform:scale(2.24)}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:8px 12px;font-weight:500;color:var(--soft);border-radius:8px;transition:color .2s,background .2s;white-space:nowrap}
+.links a:hover{color:var(--ink);background:rgba(95,179,255,.12)}
+.soc{display:flex;gap:8px}
+.ico{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;text-decoration:none;font-size:22px}
+.ico:hover{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+[hidden]{display:none!important}
+
+/* abertura */
+.hero{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(28px,5vw,64px);align-items:end;padding-top:clamp(8px,3vw,40px)}
+.hello{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--accent);background:rgba(95,179,255,.1);border:1px solid rgba(95,179,255,.4)}
+.hello i{font-size:18px}
+.name{font-size:clamp(44px,7vw,96px);line-height:1;letter-spacing:.02em}
+.role{font-size:clamp(19px,2vw,23px);font-weight:500;margin:24px 0 12px;max-width:46ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;font:700 16px/1 "Hanken Grotesk",sans-serif;text-decoration:none;border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);cursor:pointer}
+.btn.alt{background:var(--glass);color:var(--ink);border-color:var(--line);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.facts{display:grid;gap:12px}
+.facts div{border-radius:14px;padding:16px 18px;display:flex;align-items:center;gap:14px}
+.facts i{font-size:26px;color:var(--accent);flex:none}
+.facts small{display:block;color:var(--soft);font-size:13px}
+.facts strong{font-size:17px}
+
+/* patch panel */
+.panel{border-radius:16px;background:rgba(3,11,26,.72);padding:18px clamp(14px,2vw,26px) 14px;margin-top:clamp(32px,5vw,56px);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center}
+.panel .ear{width:14px;height:44px;background:#132a52;border-radius:3px;box-shadow:inset 0 0 0 4px #06122a,inset 0 0 0 7px #24497f}
+.ports{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:6px}
+.port{display:block;aspect-ratio:1/1.05;background:#020a18;border:2px solid #1f3d6b;border-radius:3px;position:relative;transition:transform .2s}
+.port:hover{transform:translateY(-3px)}
+.port::after{content:"";position:absolute;left:30%;right:30%;top:14%;height:16%;background:#163056}
+.port.on{border-color:var(--accent);box-shadow:0 0 12px rgba(95,179,255,.5)}
+.port.on::before{content:"";position:absolute;right:-1px;top:-7px;width:6px;height:6px;border-radius:50%;background:var(--accent);animation:blink 2.4s infinite}
+.port i{position:absolute;bottom:-17px;left:0;right:0;text-align:center;font-style:normal;font-size:9.5px;color:#7f97bd}
+.port.on i{color:var(--accent)}
+.panel-legend{grid-column:1/-1;display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--soft);padding-top:10px}
+.panel-legend b{color:var(--accent)}
+@keyframes blink{0%,70%,100%{opacity:1}80%{opacity:.25}}
+
+/* seções */
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.head .more{display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-weight:700;text-decoration:none;min-height:44px}
+.head .more:hover{text-decoration:underline;text-underline-offset:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.grid.proj{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+
+/* cartões de projeto */
+.card{border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:16/9;overflow:hidden;position:relative;background:#0a1a35;border-bottom:1px solid var(--line)}
+.thumb svg,.thumb img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center;transition:transform .5s}
+.card:hover .thumb svg,.card:hover .thumb img{transform:scale(1.05)}
+.url{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700;background:rgba(4,12,28,.82);border:1px solid var(--line);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.url i{color:var(--accent)}
+.body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.badges{display:flex;gap:8px;flex-wrap:wrap}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;width:fit-content;padding:4px 11px;border-radius:999px;border:1px solid var(--line)}
+.status.live{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.status.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--on-accent)}
+.body p{color:var(--soft)}
+.body ul{margin:0;padding-left:18px;color:var(--soft);display:grid;gap:3px}
+.body ul li::marker{color:var(--accent)}
+.demo{font-size:14px;padding:10px 12px;border-radius:10px;background:rgba(95,179,255,.08);border:1px dashed var(--line);color:var(--soft)}
+.demo code{color:var(--ink);font-size:13.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:rgba(95,179,255,.1);border:1px solid var(--line)}
+.go{display:flex;gap:6px 18px;flex-wrap:wrap;padding:14px 20px 18px;border-top:1px solid var(--line)}
+.go a{color:var(--accent);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:5px;min-height:36px}
+.go a.sec{color:var(--soft)}
+.go a:hover{text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
+/* projeto em destaque: ocupa a linha inteira, imagem ao lado do texto */
+.card.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr)}
+.card.feature .thumb{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}
+.card.feature .side{display:flex;flex-direction:column}
+.card.feature h3{font-size:clamp(22px,2.4vw,28px)}
+
+/* trajetória */
+.split{border-radius:22px;padding:clamp(22px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 28px 26px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-9px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--soft)}
+.tl li.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 12px rgba(95,179,255,.6)}
+.tl small{display:block;color:var(--accent);font-size:14px;font-weight:700;margin-bottom:2px}
+.tl p{color:var(--soft);margin-top:6px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.skills span{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:12px;font-weight:500}
+.skills i{font-size:19px;color:var(--accent)}
+
+/* certificados */
+.cert{border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.cert .pic{position:relative;display:block;aspect-ratio:1400/990;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(145deg,#12284d,#081730);text-decoration:none}
+.cert .pic img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;background:#fff;transition:transform .5s}
+.cert:hover .pic img{transform:scale(1.03)}
+/* aparece quando a imagem do certificado ainda não foi colocada na pasta */
+.cert .ph{position:absolute;inset:14px;border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;align-content:center;gap:6px;text-align:center;color:var(--soft);font-size:13px;padding:12px}
+.cert .ph i{font-size:40px;color:var(--accent)}
+.cert .ph b{font-family:Cinzel,Georgia,serif;color:var(--silver);font-size:15px;letter-spacing:.06em}
+.cert .info{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cert h3{font-size:17px;line-height:1.3}
+.cert .meta{font-size:14px;color:var(--soft)}
+.cert .pdf{margin-top:auto;padding-top:8px;align-self:flex-start;display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:var(--accent);text-decoration:none;min-height:32px}
+.cert .pdf:hover{text-decoration:underline;text-underline-offset:4px}
+.grid.certs{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.tier{display:inline-flex;align-items:center;gap:6px;width:fit-content;padding:4px 11px;border-radius:999px;font-size:12.5px;font-weight:700;color:#1a1206;margin-bottom:4px}
+.tier i{font-size:15px}
+.tier.gold{background:linear-gradient(135deg,#f3d98b,#b8893a)}
+.tier.silver{background:linear-gradient(135deg,#f1f3f6,#9aa3ae)}
+.tier.bronze{background:linear-gradient(135deg,#e7a77f,#9a5634)}
+.tier.alura{background:linear-gradient(135deg,#9ff5cf,#1fc77a)}
+.grid.certs.fill{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.subhead{font-family:Cinzel,Georgia,serif;color:var(--silver);font-size:clamp(22px,2.4vw,28px);margin:48px 0 20px}
+.cert .code{font-size:13px;color:var(--soft)}
+.cert .code b{color:var(--ink);font-family:ui-monospace,Consolas,monospace;letter-spacing:.04em}
+.note-cert{display:flex;gap:8px;align-items:flex-start;margin-top:22px;font-size:14px;color:var(--soft)}
+.note-cert i{color:var(--accent);font-size:19px;flex:none}
+.note-cert a{color:var(--accent)}
+
+/* contato */
+.contact{position:relative;background:linear-gradient(120deg,rgba(7,20,43,.92),rgba(18,52,107,.7)),url("fundo-circuito.jpg") center/cover no-repeat,linear-gradient(120deg,#07142b,#12346b);border-block:1px solid var(--line)}
+.contact h2{font-size:clamp(40px,6vw,72px)}
+.contact .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:34px}
+.contact a.c{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:16px;text-decoration:none;min-height:76px}
+.contact a.c i{font-size:30px;color:var(--accent)}
+.contact a.c small{display:block;font-size:13px;color:var(--soft)}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);background:rgba(4,12,28,.85)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+footer .brand{margin:0;font-size:14px}
+footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
+
+@media(max-width:980px){
+.card.feature{grid-template-columns:1fr}
+.card.feature .thumb{aspect-ratio:16/9;min-height:0;border-right:0;border-bottom:1px solid var(--line)}
+}
+@media(max-width:900px){.ports{grid-template-columns:repeat(12,minmax(0,1fr));row-gap:22px}}
+@media(max-width:760px){
+.hero{grid-template-columns:1fr;align-items:start}
+.facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.split{grid-template-columns:1fr}
+/* no celular o menu vira uma faixa que rola para o lado */
+.links{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;margin-inline:-6px;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+}
+@media(max-width:440px){.ports{grid-template-columns:repeat(8,minmax(0,1fr))}nav .brand>span:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.port.on::before{animation:none}.lift,.lift:hover,.card:hover .thumb svg,.card:hover .thumb img,.cert:hover .pic img,.port:hover{transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Leonardo Barros, início"><span class="mono" aria-hidden="true">LB<img src="logo-lb.jpg" alt="" onerror="this.remove()"></span><span>Leonardo Barros</span></a>
+    <div class="links">
+      <a href="#projetos">Projetos</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#certificados">Certificados</a>
+      <a href="#contato">Contato</a>
+      <a href="Curriculo-Leonardo-Barros.pdf" target="_blank" rel="noopener">Currículo</a>
+    </div>
+    <div class="soc">
+      <a class="ico glass lift" data-contato="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a>
+      <a class="ico glass lift" data-contato="github" href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="ti ti-brand-github"></i></a>
+      <a class="ico glass lift" data-contato="linkedin" href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+    </div>
+  </div>
+</nav>
+
+<header class="band" id="inicio">
+  <div class="wrap">
+    <div class="hero">
+      <div class="intro">
+        <p class="hello"><i class="ti ti-briefcase"></i>Meu portfólio · Site de apresentação dos meus projetos</p>
+        <h1 class="name">Leonardo Barros</h1>
+        <p class="role">Técnico em Informática (Suporte N2 e Infraestrutura) na Hard System Santos, formado em Análise e Desenvolvimento de Sistemas pela FIAP. Transformo ideias em sites e aplicações que vão para o ar.</p>
+        <p class="lead">Este é o meu site de apresentação: aqui reúno em um só lugar os portfólios dos meus projetos publicados, meus certificados e meu currículo. Do atendimento ao código, crio projetos reais, do primeiro rascunho à publicação com domínio próprio.</p>
+        <div class="ctas">
+          <a class="btn lift" href="#projetos"><i class="ti ti-arrow-down"></i>Ver projetos</a>
+          <a class="btn alt lift" href="Curriculo-Leonardo-Barros.pdf" target="_blank" rel="noopener"><i class="ti ti-file-cv"></i>Ver currículo</a>
+          <a class="btn alt lift" href="#contato"><i class="ti ti-message-circle"></i>Falar comigo</a>
+        </div>
+      </div>
+      <div class="facts">
+        <div class="glass lift"><i class="ti ti-school"></i><span><small>Formação</small><strong>ADS · FIAP</strong></span></div>
+        <div class="glass lift"><i class="ti ti-headset"></i><span><small>Atuação</small><strong>Suporte N2 e Infraestrutura</strong></span></div>
+        <div class="glass lift"><i class="ti ti-world-www"></i><span><small>Projetos publicados</small><strong id="qtd-projetos">3 no ar</strong></span></div>
+      </div>
+    </div>
+
+    <div class="panel glass" aria-label="Patch panel: cada porta acesa é um projeto">
+      <span class="ear"></span>
+      <div class="ports" id="ports"></div>
+      <span class="ear"></span>
+      <div class="panel-legend"><span><b>●</b> Porta acesa = projeto conectado (clique para ver)</span><span id="count"></span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="projetos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Portfólio de projetos</p>
+        <h2>Projetos</h2>
+        <p class="lead" style="margin-top:12px">Sites e aplicações que construí e publiquei. Todos podem ser visitados agora, e o código está no GitHub.</p>
+      </div>
+      <a class="more" data-contato="github" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Ver tudo no GitHub <i class="ti ti-arrow-up-right"></i></a>
+    </div>
+    <div class="grid proj">
+
+      <!-- PROJETO EM DESTAQUE: HSS -->
+      <article class="card feature glass lift" id="p-hss">
+        <div class="thumb">
+          <img src="img/hss.jpg" alt="Imagem de abertura do site da HSS Tecnologia Integrada" loading="lazy" width="960" height="498">
+          <span class="url"><i class="ti ti-lock"></i>hardsystemsantos.com.br</span>
+        </div>
+        <div class="side">
+          <div class="body">
+            <div class="badges"><span class="status live">No ar · domínio próprio</span><span class="status">Empresa onde trabalho</span></div>
+            <h3>HSS Tecnologia Integrada</h3>
+            <p>Site institucional de uma empresa de Santos/SP que faz automação residencial, Wi-Fi, cabeamento estruturado, painéis de LED e TI corporativo. Saiu da prévia na Vercel e hoje está publicado no domínio oficial da empresa.</p>
+            <ul>
+              <li>Duas páginas em um só site (Residencial e TI Corporativo), trocadas sem recarregar</li>
+              <li>Agaessi, assistente virtual que tira dúvidas e encaminha o cliente ao WhatsApp</li>
+              <li>Galeria de obras, perguntas frequentes e formulários de contato</li>
+              <li>Área do cliente com abertura de chamado no GLPI, aviso de cookies (LGPD) e SEO</li>
+            </ul>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsivo</span><span>SEO</span><span>LGPD</span></div>
+          </div>
+          <div class="go">
+            <a href="https://www.hardsystemsantos.com.br/" target="_blank" rel="noopener"><i class="ti ti-world"></i>Site oficial <i class="ti ti-arrow-up-right"></i></a>
+            <a class="sec" href="https://hss-projeto.vercel.app/" target="_blank" rel="noopener"><i class="ti ti-brand-vercel"></i>Prévia na Vercel</a>
+            <a class="sec" href="https://github.com/Myashiror/HSS-Projeto-Site" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Código</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO: MoneyBox -->
+      <article class="card glass lift" id="p-moneybox">
+        <div class="thumb">
+          <img src="img/moneybox.jpg" alt="Página inicial do MoneyBox: controle financeiro na palma da sua mão" loading="lazy" width="960" height="543">
+          <span class="url"><i class="ti ti-lock"></i>projeto-money-box.vercel.app</span>
+        </div>
+        <div class="body">
+          <div class="badges"><span class="status live">No ar</span><span class="status">Projeto FIAP</span></div>
+          <h3>MoneyBox, banco digital</h3>
+          <p>Site institucional e app de banco digital fictício, sem framework e sem servidor. Tem cadastro em 3 etapas com validação de CPF, Pix com comprovante, cofrinhos, cartão, gráfico de gastos e simulador de juros compostos.</p>
+          <p class="demo">Para testar, entre com <code>demo@moneybox.com</code> e a senha <code>123456</code>.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span><span>Mobile first</span></div>
+        </div>
+        <div class="go">
+          <a href="https://projeto-money-box.vercel.app" target="_blank" rel="noopener"><i class="ti ti-brand-vercel"></i>Abrir projeto <i class="ti ti-arrow-up-right"></i></a>
+          <a class="sec" href="https://github.com/Myashiror/Projeto-Money-BOX" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Código</a>
+        </div>
+      </article>
+
+      <!-- PROJETO: Classes de WoW -->
+      <article class="card glass lift" id="p-wow">
+        <div class="thumb">
+          <img src="img/wow.jpg" alt="Página inicial do guia Classes de World of Warcraft, com busca, filtros e cartões das classes" loading="lazy" width="960" height="540">
+          <span class="url"><i class="ti ti-lock"></i>classes-world-of-warcraft.vercel.app</span>
+        </div>
+        <div class="body">
+          <div class="badges"><span class="status live">No ar</span><span class="status">Primeiro projeto · 2024</span></div>
+          <h3>Guia de classes de World of Warcraft</h3>
+          <p>Guia feito por fã com as 13 classes do jogo: busca por classe, especialização, raça ou função, filtros por função (tanque, curador, DPS), facção, armadura e raça, e um botão de classe aleatória.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Busca e filtros</span></div>
+        </div>
+        <div class="go">
+          <a href="https://classes-world-of-warcraft.vercel.app" target="_blank" rel="noopener"><i class="ti ti-brand-vercel"></i>Abrir projeto <i class="ti ti-arrow-up-right"></i></a>
+          <a class="sec" href="https://github.com/Myashiror/Classes-World-of-Warcraft" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Código</a>
+        </div>
+      </article>
+
+      <!-- NOVO PROJETO: copie um <article class="card glass lift"> acima, troque textos, imagem e links,
+           e acrescente o nome na lista "projetos" no fim da página para acender mais uma porta do patch panel -->
+
+    </div>
+  </div>
+</section>
+
+<section class="band" id="trajetoria">
+  <div class="wrap split glass">
+    <div>
+      <h2>Trajetória</h2>
+      <p class="lead" style="margin:14px 0 30px">Do suporte ao código: entender como as coisas funcionam por dentro é o que me move.</p>
+      <ol class="tl">
+        <li class="now">
+          <small>11/2025 – atual · Hard System Santos</small>
+          <h3>Técnico em Informática (Suporte N2 e Infraestrutura)</h3>
+          <p>Suporte Nível 2 presencial e remoto, diagnóstico de incidentes de hardware, software e infraestrutura. Configuração de roteadores, switches, DHCP/DNS, firewall e VPN para clientes corporativos, sistemas de CFTV/IP e gestão de chamados.</p>
+        </li>
+        <li class="now">
+          <small>2026 · Hard System Santos</small>
+          <h3>Site da empresa publicado no domínio oficial</h3>
+          <p>Desenvolvi o novo site da HSS, da prévia na Vercel ao ar em hardsystemsantos.com.br, com assistente virtual próprio.</p>
+        </li>
+        <li>
+          <small>07/2024 – 07/2026 · FIAP</small>
+          <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+          <p>Curso concluído, com 4 certificados de qualificação profissional. Projeto acadêmico de destaque: MoneyBox.</p>
+        </li>
+        <li>
+          <small>04/2019 – 07/2025 · AME São Vicente</small>
+          <h3>Auxiliar de Esterilização</h3>
+          <p>Cumprimento rigoroso de normas da Anvisa e protocolos de biossegurança hospitalar, operação de autoclaves e controle de estoque, validade e rastreabilidade de insumos.</p>
+        </li>
+        <li>
+          <small>Outros cursos</small>
+          <h3>Bombeiro Profissional Civil e Informática Avançada</h3>
+          <p>Pires School (2021 – 2023) e Master Data Informática (2015 – 2016).</p>
+        </li>
+      </ol>
+    </div>
+    <div>
+      <h2>Habilidades</h2>
+      <p class="lead" style="margin-top:14px">Ferramentas que uso no trabalho e nos meus projetos.</p>
+      <p class="eyebrow" style="margin:24px 0 0">Suporte e infraestrutura</p>
+      <div class="skills" style="margin-top:12px">
+        <span class="glass lift"><i class="ti ti-device-desktop-cog"></i>Suporte N2 (remoto e presencial)</span>
+        <span class="glass lift"><i class="ti ti-server"></i>Windows Server</span>
+        <span class="glass lift"><i class="ti ti-users-group"></i>Active Directory</span>
+        <span class="glass lift"><i class="ti ti-brand-office"></i>Microsoft 365, OneDrive e SharePoint</span>
+        <span class="glass lift"><i class="ti ti-network"></i>Roteadores, switches, DHCP e DNS</span>
+        <span class="glass lift"><i class="ti ti-shield-lock"></i>Firewall e VPN</span>
+        <span class="glass lift"><i class="ti ti-plug-connected"></i>Cabeamento estruturado</span>
+        <span class="glass lift"><i class="ti ti-device-cctv"></i>CFTV/IP, DVR e NVR</span>
+        <span class="glass lift"><i class="ti ti-cpu"></i>Manutenção de hardware</span>
+        <span class="glass lift"><i class="ti ti-ticket"></i>Gestão de chamados (GLPI)</span>
+      </div>
+      <p class="eyebrow" style="margin:24px 0 0">Desenvolvimento</p>
+      <div class="skills" style="margin-top:12px">
+        <span class="glass lift"><i class="ti ti-brand-html5"></i>HTML</span>
+        <span class="glass lift"><i class="ti ti-brand-css3"></i>CSS</span>
+        <span class="glass lift"><i class="ti ti-brand-javascript"></i>JavaScript</span>
+        <span class="glass lift"><i class="ti ti-brand-php"></i>PHP</span>
+        <span class="glass lift"><i class="ti ti-sparkles"></i>IA aplicada</span>
+        <span class="glass lift"><i class="ti ti-brand-git"></i>Git e GitHub</span>
+        <span class="glass lift"><i class="ti ti-brand-vercel"></i>Vercel</span>
+        <span class="glass lift"><i class="ti ti-world-www"></i>Domínio e publicação</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="certificados">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Certificados</h2>
+        <p class="lead" style="margin-top:12px">Certificados de Qualificação Profissional conquistados na FIAP, em ordem de nível: Ouro, Prata e Bronze. Clique na imagem para ampliar.</p>
+      </div>
+    </div>
+    <div class="grid certs">
+      <!-- CERTIFICADOS em ordem de nível: Ouro, Prata, Bronze. Imagens e PDFs ficam na pasta "certificados".
+           Para acrescentar outro, copie um <article class="cert"> e use a classe do nível: tier gold, tier silver ou tier bronze -->
+      <article class="cert glass lift">
+        <a class="pic" href="certificados/cert-analise-sistemas.jpg" target="_blank" rel="noopener" aria-label="Ampliar certificado de Análise de Sistemas e Prototipação Web"><span class="ph"><i class="ti ti-certificate"></i><b>FIAP</b>Certificado de Qualificação Profissional</span><img src="certificados/cert-analise-sistemas.jpg" alt="Certificado FIAP de Análise de Sistemas e Prototipação Web, nível Gold" loading="lazy" width="1400" height="990" onerror="this.remove()"></a>
+        <div class="info"><span class="tier gold"><i class="ti ti-award-filled"></i>Ouro · Gold Certified</span><h3>Análise de Sistemas e Prototipação Web</h3><span class="meta">FIAP · Dezembro de 2024</span><span class="code">Código de validação: <b>44798EC4</b></span><a class="pdf" href="certificados/cert-analise-sistemas.pdf" target="_blank" rel="noopener"><i class="ti ti-file-type-pdf"></i>Ver em PDF</a></div>
+      </article>
+      <article class="cert glass lift">
+        <a class="pic" href="certificados/cert-mobile.jpg" target="_blank" rel="noopener" aria-label="Ampliar certificado de Desenvolvimento de Aplicações Móveis"><span class="ph"><i class="ti ti-certificate"></i><b>FIAP</b>Certificado de Qualificação Profissional</span><img src="certificados/cert-mobile.jpg" alt="Certificado FIAP de Desenvolvimento de Aplicações Móveis, nível Silver" loading="lazy" width="1400" height="990" onerror="this.remove()"></a>
+        <div class="info"><span class="tier silver"><i class="ti ti-award-filled"></i>Prata · Silver Certified</span><h3>Desenvolvimento de Aplicações Móveis</h3><span class="meta">FIAP · Dezembro de 2025</span><span class="code">Código de validação: <b>05BEC21B</b></span><a class="pdf" href="certificados/cert-mobile.pdf" target="_blank" rel="noopener"><i class="ti ti-file-type-pdf"></i>Ver em PDF</a></div>
+      </article>
+      <article class="cert glass lift">
+        <a class="pic" href="certificados/cert-web-2-0.jpg" target="_blank" rel="noopener" aria-label="Ampliar certificado de Desenvolvimento e Designer Web 2.0"><span class="ph"><i class="ti ti-certificate"></i><b>FIAP</b>Certificado de Qualificação Profissional</span><img src="certificados/cert-web-2-0.jpg" alt="Certificado FIAP de Desenvolvimento e Designer Web 2.0, nível Silver" loading="lazy" width="1400" height="990" onerror="this.remove()"></a>
+        <div class="info"><span class="tier silver"><i class="ti ti-award-filled"></i>Prata · Silver Certified</span><h3>Desenvolvimento e Designer Web 2.0</h3><span class="meta">FIAP · Junho de 2025</span><span class="code">Código de validação: <b>3CA052F4</b></span><a class="pdf" href="certificados/cert-web-2-0.pdf" target="_blank" rel="noopener"><i class="ti ti-file-type-pdf"></i>Ver em PDF</a></div>
+      </article>
+      <article class="cert glass lift">
+        <a class="pic" href="certificados/cert-ia-iot.jpg" target="_blank" rel="noopener" aria-label="Ampliar certificado de Estratégia e Inovação Tecnológica com IA e IoT"><span class="ph"><i class="ti ti-certificate"></i><b>FIAP</b>Certificado de Qualificação Profissional</span><img src="certificados/cert-ia-iot.jpg" alt="Certificado FIAP de Estratégia e Inovação Tecnológica com aplicações em IA e IoT, nível Bronze" loading="lazy" width="1400" height="990" onerror="this.remove()"></a>
+        <div class="info"><span class="tier bronze"><i class="ti ti-award-filled"></i>Bronze · Bronze Certified</span><h3>Estratégia e Inovação Tecnológica com aplicações em IA e IoT</h3><span class="meta">FIAP · Julho de 2026</span><span class="code">Código de validação: <b>D07D7570</b></span><a class="pdf" href="certificados/cert-ia-iot.pdf" target="_blank" rel="noopener"><i class="ti ti-file-type-pdf"></i>Ver em PDF</a></div>
+      </article>
+    </div>
+    <p class="note-cert"><i class="ti ti-shield-check"></i>Para confirmar a autenticidade, acesse <a href="https://www.fiap.com.br/consultadocumento" target="_blank" rel="noopener">fiap.com.br/consultadocumento</a> e informe o código de validação. Dados pessoais foram ocultados nas cópias.</p>
+
+    <h3 class="subhead">Cursos complementares</h3>
+    <div class="grid certs fill">
+      <!-- CURSOS COMPLEMENTARES (Alura e outras plataformas) -->
+      <article class="cert glass lift">
+        <a class="pic" href="certificados/cert-alura-logica-js.jpg" target="_blank" rel="noopener" aria-label="Ampliar certificado da Alura de Lógica de programação com JavaScript"><span class="ph"><i class="ti ti-certificate"></i><b>Alura</b>Certificado de conclusão</span><img src="certificados/cert-alura-logica-js.jpg" alt="Certificado de conclusão da Alura: Lógica de programação, mergulhe em programação com JavaScript" loading="lazy" width="1400" height="941" onerror="this.remove()"></a>
+        <div class="info"><span class="tier alura"><i class="ti ti-school"></i>Alura · Curso livre</span><h3>Lógica de programação: mergulhe em programação com JavaScript</h3><span class="meta">Alura · Setembro de 2024 · 6 horas</span><a class="pdf" href="certificados/cert-alura-logica-js.pdf" target="_blank" rel="noopener"><i class="ti ti-file-type-pdf"></i>Ver em PDF</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contato">
+  <div class="wrap">
+    <h2>Vamos conversar?</h2>
+    <p class="lead" style="margin-top:14px">Aberto a oportunidades em TI e desenvolvimento, e a projetos de sites.</p>
+    <div class="row">
+      <a class="c glass lift" data-contato="whatsapp" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i><span><strong>WhatsApp</strong><small>Mensagem direta</small></span></a>
+      <a class="c glass lift" data-contato="email" href="#"><i class="ti ti-mail"></i><span><strong>E-mail</strong><small data-mostra="email"></small></span></a>
+      <a class="c glass lift" data-contato="github" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i><span><strong>GitHub</strong><small>@Myashiror · meus repositórios</small></span></a>
+      <a class="c glass lift" data-contato="linkedin" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-linkedin"></i><span><strong>LinkedIn</strong><small>/in/leonardortbarros · carreira</small></span></a>
+      <a class="c glass lift" href="Curriculo-Leonardo-Barros.pdf" target="_blank" rel="noopener"><i class="ti ti-file-cv"></i><span><strong>Currículo</strong><small>Ver ou baixar em PDF</small></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><span class="mono" aria-hidden="true">LB<img src="logo-lb.jpg" alt="" onerror="this.remove()"></span><span>Leonardo Barros</span></a>
+    <span>© <span id="ano">2026</span> Leonardo Barros · <a href="#inicio">Voltar ao topo ↑</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  /* ===== SEUS CONTATOS: preencha aqui. O que ficar vazio ("") some do site sozinho. =====
+     whatsapp: 55 + DDD + número, só dígitos (ex.: "5513999998888")
+     linkedin: o endereço completo do seu perfil
+     email:    seu e-mail */
+  const CONTATO = {
+    github:   "https://github.com/Myashiror",
+    whatsapp: "5513988684884",
+    linkedin: "https://www.linkedin.com/in/leonardortbarros/",
+    email:    "Leonardo-Myashiror@hotmail.com"
+  };
+
+  const link = {
+    github:   CONTATO.github,
+    whatsapp: CONTATO.whatsapp && "https://wa.me/" + CONTATO.whatsapp.replace(/\D/g, ""),
+    linkedin: CONTATO.linkedin,
+    email:    CONTATO.email && "mailto:" + CONTATO.email
+  };
+  document.querySelectorAll("[data-contato]").forEach(a => {
+    const url = link[a.dataset.contato];
+    if (url) a.href = url; else a.hidden = true;
+  });
+  document.querySelectorAll("[data-mostra=email]").forEach(s => s.textContent = CONTATO.email);
+
+  /* Patch panel: uma porta acesa para cada projeto. Para acender mais uma, acrescente [nome, id do cartão]. */
+  const projetos = [["HSS Tecnologia Integrada", "p-hss"], ["MoneyBox", "p-moneybox"], ["Classes de WoW", "p-wow"]];
+  const total = 24;
+  document.getElementById("ports").innerHTML = Array.from({length: total}, (_, i) => {
+    const p = projetos[i];
+    return p
+      ? `<a class="port on" href="#${p[1]}" title="Porta ${i + 1}: ${p[0]}" aria-label="Porta ${i + 1}: ${p[0]}"><i>${i + 1}</i></a>`
+      : `<span class="port" title="Porta ${i + 1} livre"><i>${i + 1}</i></span>`;
+  }).join("");
+  document.getElementById("count").textContent = projetos.length + " de " + total + " portas em uso";
+  document.getElementById("qtd-projetos").textContent = projetos.length + " no ar";
+  document.getElementById("ano").textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
