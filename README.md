@@ -51,7 +51,7 @@ Atuo com suporte técnico Nível 2 e infraestrutura (redes, servidores Windows, 
 |---|---|
 | 🏠 **Início** | Apresentação, atalhos para projetos, currículo e contato |
 | 🔌 **Patch panel** | Cada porta acesa é um projeto (clique para ir até ele) |
-| 🚀 **Projetos** | Cartões com imagem, descrição, tecnologias, link do site (no ar ou demonstração) e do código |
+| 🚀 **Projetos** | Cartões com imagem, vídeo de demonstração, descrição, tecnologias, link do site (no ar ou demonstração) e do código |
 | 🧭 **Trajetória** | Experiência profissional, formação e cursos |
 | 🛠️ **Habilidades** | Suporte e infraestrutura · Desenvolvimento |
 | 🎓 **Certificados** | FIAP em ordem de nível (Ouro, Prata, Bronze) e cursos complementares, em imagem e PDF |
@@ -66,6 +66,8 @@ Atuo com suporte técnico Nível 2 e infraestrutura (redes, servidores Windows, 
 | **HSS Tecnologia Integrada** | Site institucional da empresa onde trabalho, com duas páginas (Residencial e TI Corporativo), o assistente virtual **Agaessi**, galeria de obras, área do cliente (GLPI), LGPD e SEO | 🟢 **No ar** (domínio próprio) | [hardsystemsantos.com.br](https://www.hardsystemsantos.com.br/) | [HSS-Projeto-Site](https://github.com/Myashiror/HSS-Projeto-Site) |
 | **MoneyBox** | Site e app de banco digital (projeto FIAP): cadastro com validação de CPF, Pix, cofrinhos, cartão e simulador de juros | 🧪 Demonstração | [projeto-money-box.vercel.app](https://projeto-money-box.vercel.app) | [Projeto-Money-BOX](https://github.com/Myashiror/Projeto-Money-BOX) |
 | **Classes de World of Warcraft** | Guia das 13 classes com busca e filtros por função, facção, armadura e raça | 🧪 Demonstração | [classes-world-of-warcraft.vercel.app](https://classes-world-of-warcraft.vercel.app) | [Classes-World-of-Warcraft](https://github.com/Myashiror/Classes-World-of-Warcraft) |
+
+Cada cartão tem o botão **Assistir vídeo**, com uma demonstração gravada do projeto. Os vídeos ficam em [`videos/`](videos) e só carregam quando a pessoa clica.
 
 ## 🎓 Certificados
 
@@ -105,6 +107,7 @@ Sem dependências para instalar e sem etapa de build.
 ├── index.html                      página completa (estilos e script no próprio arquivo)
 ├── Curriculo-Leonardo-Barros.pdf   currículo
 ├── img/                            capturas usadas nos cartões de projeto
+├── videos/                         vídeos de demonstração (hss, moneybox, wow)
 ├── certificados/                   certificados em JPG e PDF
 └── docs/                           imagens deste README
 ```

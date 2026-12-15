@@ -123,6 +123,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
 .thumb svg,.thumb img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center;transition:transform .5s}
 .card:hover .thumb svg,.card:hover .thumb img{transform:scale(1.05)}
 .url{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700;background:rgba(4,12,28,.82);border:1px solid var(--line);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:9px;padding:11px 18px 11px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(4,12,28,.78);color:#fff;font:700 14.5px/1 "Hanken Grotesk",system-ui,sans-serif;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 8px 28px rgba(0,0,0,.45);transition:background .2s,transform .2s}
+.play i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:16px}
+.play:hover,.play:focus-visible{background:rgba(4,12,28,.92);transform:translate(-50%,-50%) scale(1.05)}
+.play:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.thumb video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
 .url i{color:var(--accent)}
 .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
 .badges{display:flex;gap:8px;flex-wrap:wrap}
@@ -286,6 +291,7 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
         <div class="thumb">
           <img src="img/hss.jpg" alt="Imagem de abertura do site da HSS Tecnologia Integrada" loading="lazy" width="960" height="498">
           <span class="url"><i class="ti ti-lock"></i>hardsystemsantos.com.br</span>
+          <button class="play" type="button" data-video="videos/hss.mp4" aria-label="Assistir vídeo de demonstração: site da HSS"><i class="ti ti-player-play-filled"></i><span>Assistir vídeo · 1:03</span></button>
         </div>
         <div class="side">
           <div class="body">
@@ -313,6 +319,7 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
         <div class="thumb">
           <img src="img/moneybox.jpg" alt="Página inicial do MoneyBox: controle financeiro na palma da sua mão" loading="lazy" width="960" height="543">
           <span class="url"><i class="ti ti-lock"></i>projeto-money-box.vercel.app</span>
+          <button class="play" type="button" data-video="videos/moneybox.mp4" aria-label="Assistir vídeo de demonstração: MoneyBox"><i class="ti ti-player-play-filled"></i><span>Assistir vídeo · 1:04</span></button>
         </div>
         <div class="body">
           <div class="badges"><span class="status demo">Demonstração</span><span class="status">Projeto FIAP</span></div>
@@ -322,7 +329,7 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
           <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span><span>Mobile first</span></div>
         </div>
         <div class="go">
-          <a href="https://projeto-money-box.vercel.app" target="_blank" rel="noopener"><i class="ti ti-player-play"></i>Ver demonstração <i class="ti ti-arrow-up-right"></i></a>
+          <a href="https://projeto-money-box.vercel.app" target="_blank" rel="noopener"><i class="ti ti-external-link"></i>Abrir demonstração <i class="ti ti-arrow-up-right"></i></a>
           <a class="sec" href="https://github.com/Myashiror/Projeto-Money-BOX" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Código</a>
         </div>
       </article>
@@ -332,6 +339,7 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
         <div class="thumb">
           <img src="img/wow.jpg" alt="Página inicial do guia Classes de World of Warcraft, com busca, filtros e cartões das classes" loading="lazy" width="960" height="540">
           <span class="url"><i class="ti ti-lock"></i>classes-world-of-warcraft.vercel.app</span>
+          <button class="play" type="button" data-video="videos/wow.mp4" aria-label="Assistir vídeo de demonstração: Classes de World of Warcraft"><i class="ti ti-player-play-filled"></i><span>Assistir vídeo · 0:51</span></button>
         </div>
         <div class="body">
           <div class="badges"><span class="status demo">Demonstração</span><span class="status">Primeiro projeto · 2024</span></div>
@@ -340,7 +348,7 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
           <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Busca e filtros</span></div>
         </div>
         <div class="go">
-          <a href="https://classes-world-of-warcraft.vercel.app" target="_blank" rel="noopener"><i class="ti ti-player-play"></i>Ver demonstração <i class="ti ti-arrow-up-right"></i></a>
+          <a href="https://classes-world-of-warcraft.vercel.app" target="_blank" rel="noopener"><i class="ti ti-external-link"></i>Abrir demonstração <i class="ti ti-arrow-up-right"></i></a>
           <a class="sec" href="https://github.com/Myashiror/Classes-World-of-Warcraft" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Código</a>
         </div>
       </article>
@@ -513,6 +521,19 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
       : `<span class="port" title="Porta ${i + 1} livre"><i>${i + 1}</i></span>`;
   }).join("");
   document.getElementById("count").textContent = projetos.length + " de " + total + " portas em uso";
+  /* Vídeos de demonstração: o vídeo só é carregado quando a pessoa clica em "Assistir vídeo". */
+  document.querySelectorAll(".play").forEach(btn => btn.addEventListener("click", () => {
+    const thumb = btn.closest(".thumb");
+    const img = thumb.querySelector("img");
+    const video = document.createElement("video");
+    video.src = btn.dataset.video;
+    video.poster = img ? img.getAttribute("src") : "";
+    video.controls = true; video.autoplay = true; video.muted = true; video.playsInline = true;
+    video.setAttribute("aria-label", btn.getAttribute("aria-label"));
+    video.addEventListener("play", () => document.querySelectorAll(".thumb video").forEach(v => { if (v !== video) v.pause(); }));
+    thumb.replaceChildren(video);
+    video.focus();
+  }));
   document.getElementById("ano").textContent = new Date().getFullYear();
 }
 </script>
