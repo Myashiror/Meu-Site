@@ -2,7 +2,7 @@
 
 # Leonardo Barros · Portfólio
 
-**Meu site de apresentação: reúno em um só lugar os meus projetos publicados, certificados e currículo.**
+**Meu site de apresentação: reúno em um só lugar os meus projetos, certificados e currículo.**
 
 Técnico em Informática (Suporte N2 e Infraestrutura) na Hard System Santos · Tecnólogo em Análise e Desenvolvimento de Sistemas pela FIAP
 
@@ -41,7 +41,7 @@ Técnico em Informática (Suporte N2 e Infraestrutura) na Hard System Santos · 
 
 ## 💡 Sobre
 
-Este é o **meu site de apresentação**. Ele foi feito para quem quer conhecer meu trabalho de uma vez só: recrutadores, clientes e colegas de área. Em vez de mandar vários links soltos, eu mando este: aqui estão os portfólios dos meus projetos no ar, minha trajetória, minhas habilidades, meus certificados e meu currículo.
+Este é o **meu site de apresentação**. Ele foi feito para quem quer conhecer meu trabalho de uma vez só: recrutadores, clientes e colegas de área. Em vez de mandar vários links soltos, eu mando este: aqui estão os portfólios dos meus projetos (um no ar e dois de demonstração), minha trajetória, minhas habilidades, meus certificados e meu currículo.
 
 Atuo com suporte técnico Nível 2 e infraestrutura (redes, servidores Windows, Microsoft 365, CFTV/IP) e, em paralelo, desenvolvo sites e aplicações web que vão do primeiro rascunho à publicação com domínio próprio.
 
@@ -50,8 +50,8 @@ Atuo com suporte técnico Nível 2 e infraestrutura (redes, servidores Windows, 
 | Seção | Conteúdo |
 |---|---|
 | 🏠 **Início** | Apresentação, atalhos para projetos, currículo e contato |
-| 🔌 **Patch panel** | Cada porta acesa é um projeto publicado (clique para ir até ele) |
-| 🚀 **Projetos** | Cartões com imagem, descrição, tecnologias, link do site no ar e do código |
+| 🔌 **Patch panel** | Cada porta acesa é um projeto (clique para ir até ele) |
+| 🚀 **Projetos** | Cartões com imagem, descrição, tecnologias, link do site (no ar ou demonstração) e do código |
 | 🧭 **Trajetória** | Experiência profissional, formação e cursos |
 | 🛠️ **Habilidades** | Suporte e infraestrutura · Desenvolvimento |
 | 🎓 **Certificados** | FIAP em ordem de nível (Ouro, Prata, Bronze) e cursos complementares, em imagem e PDF |
@@ -61,11 +61,11 @@ Atuo com suporte técnico Nível 2 e infraestrutura (redes, servidores Windows, 
 
 <img src="docs/projetos.jpg" alt="Seção de projetos do portfólio" width="900">
 
-| Projeto | Descrição | No ar | Código |
-|---|---|---|---|
-| **HSS Tecnologia Integrada** | Site institucional da empresa onde trabalho, com duas páginas (Residencial e TI Corporativo), o assistente virtual **Agaessi**, galeria de obras, área do cliente (GLPI), LGPD e SEO | [hardsystemsantos.com.br](https://www.hardsystemsantos.com.br/) | [HSS-Projeto-Site](https://github.com/Myashiror/HSS-Projeto-Site) |
-| **MoneyBox** | Site e app de banco digital (projeto FIAP): cadastro com validação de CPF, Pix, cofrinhos, cartão e simulador de juros | [projeto-money-box.vercel.app](https://projeto-money-box.vercel.app) | [Projeto-Money-BOX](https://github.com/Myashiror/Projeto-Money-BOX) |
-| **Classes de World of Warcraft** | Guia das 13 classes com busca e filtros por função, facção, armadura e raça | [classes-world-of-warcraft.vercel.app](https://classes-world-of-warcraft.vercel.app) | [Classes-World-of-Warcraft](https://github.com/Myashiror/Classes-World-of-Warcraft) |
+| Projeto | Descrição | Situação | Link | Código |
+|---|---|---|---|---|
+| **HSS Tecnologia Integrada** | Site institucional da empresa onde trabalho, com duas páginas (Residencial e TI Corporativo), o assistente virtual **Agaessi**, galeria de obras, área do cliente (GLPI), LGPD e SEO | 🟢 **No ar** (domínio próprio) | [hardsystemsantos.com.br](https://www.hardsystemsantos.com.br/) | [HSS-Projeto-Site](https://github.com/Myashiror/HSS-Projeto-Site) |
+| **MoneyBox** | Site e app de banco digital (projeto FIAP): cadastro com validação de CPF, Pix, cofrinhos, cartão e simulador de juros | 🧪 Demonstração | [projeto-money-box.vercel.app](https://projeto-money-box.vercel.app) | [Projeto-Money-BOX](https://github.com/Myashiror/Projeto-Money-BOX) |
+| **Classes de World of Warcraft** | Guia das 13 classes com busca e filtros por função, facção, armadura e raça | 🧪 Demonstração | [classes-world-of-warcraft.vercel.app](https://classes-world-of-warcraft.vercel.app) | [Classes-World-of-Warcraft](https://github.com/Myashiror/Classes-World-of-Warcraft) |
 
 ## 🎓 Certificados
 

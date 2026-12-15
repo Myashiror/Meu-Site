@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leonardo Barros · Portfólio e apresentação</title>
-<meta name="description" content="Portfólio de Leonardo Barros: técnico em informática (suporte N2 e infraestrutura) formado em Análise e Desenvolvimento de Sistemas pela FIAP. Sites e aplicações web publicados, como o site da HSS Tecnologia Integrada e o MoneyBox.">
+<meta name="description" content="Portfólio de Leonardo Barros: técnico em informática (suporte N2 e infraestrutura) formado em Análise e Desenvolvimento de Sistemas pela FIAP. Site da HSS Tecnologia Integrada no ar e projetos de demonstração, como o MoneyBox.">
 <meta property="og:title" content="Leonardo Barros · Portfólio">
-<meta property="og:description" content="Meu site de apresentação: projetos publicados, certificados e currículo. Suporte de TI, infraestrutura e desenvolvimento web.">
+<meta property="og:description" content="Meu site de apresentação: projetos, certificados e currículo. Suporte de TI, infraestrutura e desenvolvimento web.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://meu-site-teal-psi.vercel.app/">
 <meta property="og:image" content="https://meu-site-teal-psi.vercel.app/docs/inicio.jpg">
@@ -129,6 +129,8 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offse
 .status{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;width:fit-content;padding:4px 11px;border-radius:999px;border:1px solid var(--line)}
 .status.live{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .status.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--on-accent)}
+.status.demo{border-style:dashed;color:var(--ink,inherit)}
+.status.demo::before{content:"";width:7px;height:7px;border-radius:50%;border:1.5px solid currentColor}
 .body p{color:var(--soft)}
 .body ul{margin:0;padding-left:18px;color:var(--soft);display:grid;gap:3px}
 .body ul li::marker{color:var(--accent)}
@@ -244,7 +246,7 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
         <p class="hello"><i class="ti ti-briefcase"></i>Meu portfólio · Site de apresentação dos meus projetos</p>
         <h1 class="name">Leonardo Barros</h1>
         <p class="role">Técnico em Informática (Suporte N2 e Infraestrutura) na Hard System Santos, formado em Análise e Desenvolvimento de Sistemas pela FIAP. Transformo ideias em sites e aplicações que vão para o ar.</p>
-        <p class="lead">Este é o meu site de apresentação: aqui reúno em um só lugar os portfólios dos meus projetos publicados, meus certificados e meu currículo. Do atendimento ao código, crio projetos reais, do primeiro rascunho à publicação com domínio próprio.</p>
+        <p class="lead">Este é o meu site de apresentação: aqui reúno em um só lugar os portfólios dos meus projetos (o site da HSS, que está no ar, e projetos hospedados para demonstração), meus certificados e meu currículo. Do atendimento ao código, crio projetos reais, do primeiro rascunho à publicação com domínio próprio.</p>
         <div class="ctas">
           <a class="btn lift" href="#projetos"><i class="ti ti-arrow-down"></i>Ver projetos</a>
           <a class="btn alt lift" href="Curriculo-Leonardo-Barros.pdf" target="_blank" rel="noopener"><i class="ti ti-file-cv"></i>Ver currículo</a>
@@ -254,7 +256,7 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
       <div class="facts">
         <div class="glass lift"><i class="ti ti-school"></i><span><small>Formação</small><strong>ADS · FIAP</strong></span></div>
         <div class="glass lift"><i class="ti ti-headset"></i><span><small>Atuação</small><strong>Suporte N2 e Infraestrutura</strong></span></div>
-        <div class="glass lift"><i class="ti ti-world-www"></i><span><small>Projetos publicados</small><strong id="qtd-projetos">3 no ar</strong></span></div>
+        <div class="glass lift"><i class="ti ti-world-www"></i><span><small>Projetos</small><strong>1 no ar · 2 demos</strong></span></div>
       </div>
     </div>
 
@@ -273,7 +275,7 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
       <div>
         <p class="eyebrow">Portfólio de projetos</p>
         <h2>Projetos</h2>
-        <p class="lead" style="margin-top:12px">Sites e aplicações que construí e publiquei. Todos podem ser visitados agora, e o código está no GitHub.</p>
+        <p class="lead" style="margin-top:12px">Sites e aplicações que construí. O site da HSS está no ar no domínio da empresa; o MoneyBox e o guia de WoW estão hospedados para demonstração. O código de todos está no GitHub.</p>
       </div>
       <a class="more" data-contato="github" href="#" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Ver tudo no GitHub <i class="ti ti-arrow-up-right"></i></a>
     </div>
@@ -313,14 +315,14 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
           <span class="url"><i class="ti ti-lock"></i>projeto-money-box.vercel.app</span>
         </div>
         <div class="body">
-          <div class="badges"><span class="status live">No ar</span><span class="status">Projeto FIAP</span></div>
+          <div class="badges"><span class="status demo">Demonstração</span><span class="status">Projeto FIAP</span></div>
           <h3>MoneyBox, banco digital</h3>
           <p>Site institucional e app de banco digital fictício, sem framework e sem servidor. Tem cadastro em 3 etapas com validação de CPF, Pix com comprovante, cofrinhos, cartão, gráfico de gastos e simulador de juros compostos.</p>
           <p class="demo">Para testar, entre com <code>demo@moneybox.com</code> e a senha <code>123456</code>.</p>
           <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>localStorage</span><span>Mobile first</span></div>
         </div>
         <div class="go">
-          <a href="https://projeto-money-box.vercel.app" target="_blank" rel="noopener"><i class="ti ti-brand-vercel"></i>Abrir projeto <i class="ti ti-arrow-up-right"></i></a>
+          <a href="https://projeto-money-box.vercel.app" target="_blank" rel="noopener"><i class="ti ti-player-play"></i>Ver demonstração <i class="ti ti-arrow-up-right"></i></a>
           <a class="sec" href="https://github.com/Myashiror/Projeto-Money-BOX" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Código</a>
         </div>
       </article>
@@ -332,13 +334,13 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
           <span class="url"><i class="ti ti-lock"></i>classes-world-of-warcraft.vercel.app</span>
         </div>
         <div class="body">
-          <div class="badges"><span class="status live">No ar</span><span class="status">Primeiro projeto · 2024</span></div>
+          <div class="badges"><span class="status demo">Demonstração</span><span class="status">Primeiro projeto · 2024</span></div>
           <h3>Guia de classes de World of Warcraft</h3>
           <p>Guia feito por fã com as 13 classes do jogo: busca por classe, especialização, raça ou função, filtros por função (tanque, curador, DPS), facção, armadura e raça, e um botão de classe aleatória.</p>
           <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Busca e filtros</span></div>
         </div>
         <div class="go">
-          <a href="https://classes-world-of-warcraft.vercel.app" target="_blank" rel="noopener"><i class="ti ti-brand-vercel"></i>Abrir projeto <i class="ti ti-arrow-up-right"></i></a>
+          <a href="https://classes-world-of-warcraft.vercel.app" target="_blank" rel="noopener"><i class="ti ti-player-play"></i>Ver demonstração <i class="ti ti-arrow-up-right"></i></a>
           <a class="sec" href="https://github.com/Myashiror/Classes-World-of-Warcraft" target="_blank" rel="noopener"><i class="ti ti-brand-github"></i>Código</a>
         </div>
       </article>
@@ -511,7 +513,6 @@ footer .mono{width:32px;height:32px;font-size:12px;border-radius:8px}
       : `<span class="port" title="Porta ${i + 1} livre"><i>${i + 1}</i></span>`;
   }).join("");
   document.getElementById("count").textContent = projetos.length + " de " + total + " portas em uso";
-  document.getElementById("qtd-projetos").textContent = projetos.length + " no ar";
   document.getElementById("ano").textContent = new Date().getFullYear();
 }
 </script>
